@@ -24,3 +24,19 @@ def baseFrequency(strand):
         strandDict[base] += 1
 
     return strandDict
+
+def transcript(strand):
+    strand.replace("A", "R")
+    strand.replace("T", "A")
+    strand.replace("R", "T")
+    strand.replace("C", "R")
+    strand.replace("G", "C")
+    strand.replace("R", "G")
+
+def translate(strand):
+    strand.replace("A", "R")
+    strand.replace("T", "A")
+    strand.replace("R", "U")
+    strand.replace("C", "R")
+    strand.replace("G", "C")
+    strand.replace("R", "G")
