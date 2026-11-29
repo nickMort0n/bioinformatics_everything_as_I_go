@@ -18,7 +18,7 @@ def randStrand(this, length): #naming self this bc no this pointer in python
 
 
 def baseFrequency(strand):
-    strandDict = {"A": 0, "T": 0, "G": 0, "C": 0}
+    strandDict = {"A": 0, "T": 0, "C": 0, "G": 0}
 
     for base in strand:
         strandDict[base] += 1
